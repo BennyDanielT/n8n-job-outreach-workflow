@@ -187,5 +187,5 @@ def test_pdf_text_layer_is_ats_readable(master):
     pdf = asyncio.run(render.to_pdf(render.to_html(master, render.untailored(master)), Settings(pdf_engine="weasyprint")))
     text = " ".join(p.extract_text() for p in PdfReader(BytesIO(pdf)).pages)
     assert "­" not in text
-    for word in ("benny28dany@gmail.com", "Trihedral Engineering Limited", "FastMCP", "Kubernetes", "PostgreSQL"):
+    for word in (master.contact.email, "Trihedral Engineering Limited", "FastMCP", "Kubernetes", "PostgreSQL"):
         assert word in text, word

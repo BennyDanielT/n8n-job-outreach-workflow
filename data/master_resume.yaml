@@ -18,8 +18,9 @@ layout:
 contact:
   name: Benny Daniel Tharigopala
   location: Canada
-  phone: "782-882-2954"
-  email: benny28dany@gmail.com
+  # Placeholders, because this repo is public. Put your real details in a private copy (MASTER_RESUME_PATH).
+  phone: "555-555-0100"
+  email: you@example.com
   links:
     - label: linkedin.com/in/bennydaniel616
       url: https://www.linkedin.com/in/bennydaniel616/
